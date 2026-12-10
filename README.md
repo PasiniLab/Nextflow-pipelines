@@ -30,6 +30,7 @@ Nextflow-pipelines/
 ## Requirements
  
 [Nextflow](https://www.nextflow.io/docs/latest/install.html) ≥ 24.04 (tested with 24.10.5)
+
 All software used by the pipelines runs inside container images built from
 [PasiniLab/docker-image](https://github.com/PasiniLab/docker-image), so no other tool needs to be installed.
  
