@@ -2,7 +2,7 @@
  
 **Reminder:** before launching the pipeline, review the `params` block of `nextflow.config`. All user-editable parameters are defined there.
  
-All software used by the pipeline is the Singularity image created from this Docker image: [docker-image](https://github.com/PasiniLab/docker-image/rnaseq).
+All software used by the pipeline is the Singularity image created from this Docker image: [docker-image](https://github.com/PasiniLab/docker-image).
  
 Current Singularity image:
  
