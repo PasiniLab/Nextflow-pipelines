@@ -111,7 +111,6 @@ if a `spike_control` has `spike = FALSE`, if `spike`/`is_input` are not TRUE/FAL
 | `length_trimming` | `false` | Whether to trim reads to a fixed length. Use `true` or `false`. |
 | `length` | `50` | Read length to keep when `length_trimming = true`. |
 | `adapter_polyG_trimming` | `true` | Whether to perform adapter and polyG trimming. Use `true` or `false`. |
-| `read_length` | `150` | Sequencing read length (bp): `50`, `100` or `150` (choose the closest). Used to pick the effective genome size. Ignored when `length_trimming = true` (then `length` is used). |
 | `aligner` | `Bowtie2` | Aligner to use. Available options: `Bowtie`, `Bowtie2`. |
 | `macs2_pvalue_narrow` | `1e-5` | MACS2 p-value threshold for narrow peak calling. |
 | `macs2_pvalue_broad` | `1e-5` | MACS2 p-value threshold for broad peak calling. |
