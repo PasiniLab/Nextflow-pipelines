@@ -109,7 +109,6 @@ A positive log2 fold change means higher expression in `treated`.
 | treated | control |
 |---|---|
 | KO | Par |
-| KO_rescue | KO |
  
 ---
  
