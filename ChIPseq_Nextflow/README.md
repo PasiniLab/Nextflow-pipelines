@@ -254,9 +254,6 @@ ref_input     = params.ref_inputs[params.ref_name]
 bowtie_index  = params.bowtie_indexes[params.ref_name]
 bowtie2_index = params.bowtie2_indexes[params.ref_name]
 macs2_gsize   = params.macs2_gsizes[params.ref_name]
-rep_masker    = params.rep_maskers[params.ref_name]
-bit           = params.bits[params.ref_name]
-egenome_size  = params.egenome_sizes[params.ref_name][params.length_trimming ? params.length : params.read_length]
 promoter_gtf  = params.promoter_gtfs[params.ref_name]
 ```
  
