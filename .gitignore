@@ -1,0 +1,7 @@
+work/
+.nextflow/
+.nextflow.log*
+results/
+LOG/
+*.slurm.log
+*.sif
