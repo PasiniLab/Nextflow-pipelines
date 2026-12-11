@@ -99,6 +99,7 @@ Column description:
  
 The pipeline stops at launch with a clear message if a `control` or `spike_control` is not a sample of the sheet,
 if a `spike_control` has `spike = FALSE`, if `spike`/`is_input` are not TRUE/FALSE or if a FASTQ file does not exist.
+
 ---
 
 ## User-editable parameters: `params.config`
@@ -243,24 +244,6 @@ From this GTF the pipeline builds two promoter files at each run (one TSS per tr
 `promoters_all.bed` (all transcripts) and `promoters_proteinCoding.bed` (`transcript_type "protein_coding"`).
 They are saved in `results/04peak_annot/promoters/`. How the GTF was obtained is described in `reference/README.md`.
 For a genome set to `null`, only the ChIPseeker annotation runs.
-
-### QC resources and effective genome sizes
- 
-```nextflow
-rep_maskers = [
-  mm10: "${params.labdata}/Databases/RepeatMasker_noRandom_mm10.bed",
-  hg38: "${params.labdata}/Databases/RepeatMasker_noRandom_hg38.bed"
-]
-bits = [
-  mm10: "${params.labdata}/Databases/mm10.2bit",
-  hg38: "${params.labdata}/Databases/hg38.2bit"
-]
-// deepTools effective genome sizes (uniquely mappable bases) by read length
-egenome_sizes = [
-  mm10: [50: 2308125349, 100: 2467481108, 150: 2494787188],
-  hg38: [50: 2701495761, 100: 2805636331, 150: 2862010578]
-]
-```
 
 ### Derived parameters
  
