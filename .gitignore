@@ -5,3 +5,5 @@ results/
 LOG/
 *.slurm.log
 *.sif
+.DS_Store
+._*
